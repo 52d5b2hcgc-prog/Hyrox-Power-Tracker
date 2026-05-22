@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HYROX Power Tracker icon">
+  <rect width="512" height="512" rx="96" fill="#155f43"/>
+  <path fill="#f7f4ed" d="M96 122h64v106h192V122h64v268h-64V284H160v106H96z"/>
+  <path fill="#e8c45b" d="M151 420h210v34H151z"/>
+  <circle cx="256" cy="256" r="42" fill="#c95445"/>
+</svg>
